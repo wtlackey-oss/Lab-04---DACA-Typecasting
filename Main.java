@@ -32,6 +32,6 @@ public class Main
 		// OUTPUT SECTION
 		System.out.println("Average DACA-recipient Tax Contribution: $" + avgDacaTaxContribution);
 		System.out.println("Rounded down to nearest whole dollar: $" + avgDacaTaxContributionRounded);
-		System.out.println("State with most DACA recipients:" + stateMostDaca);
+		System.out.println("State with most DACA recipients: " + stateMostDaca);
 	}
 }
